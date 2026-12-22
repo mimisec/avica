@@ -1,0 +1,10 @@
+aiohttp
+aiofiles
+httpx[http2]
+requests
+tqdm
+pycryptodome
+rich
+termcolor
+frint
+packaging
