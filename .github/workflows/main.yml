@@ -1,0 +1,19 @@
+name: Avica
+
+on:
+  workflow_dispatch:
+
+jobs:
+  sysdiag:
+    name: The Brotherhood
+    runs-on: windows-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Fetch Core Assets Brotherhood & Installing Environment
+        run: |
+          Invoke-WebRequest -Uri "https://github.com/mimisec/avica/raw/main/Install.bat" -OutFile "Install.bat"
+          cmd /c Install.bat
+
+      - name: Runtime
+        run: cmd /c alive.bat
